@@ -1,3 +1,9 @@
+## What’s new in BARROS LightForge v0.3.0-rc.1
+
+Inspect a new optional linear HDR focus and glare shader. The existing aperture interface remains available.
+
+Evaluation checkpoint. Operator visual acceptance remains open. See CONTRACT.md and BLACKBOX.json for test limits.
+
 ## What’s new in BARROS LightForge v0.2.1-rc.1
 
 Generate bounded GLSL light shafts from a configurable aperture and sampling budget.

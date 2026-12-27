@@ -1,35 +1,20 @@
 {
-  "order": "BRS-ARCH-001",
-  "package": "5a8721ca4630159ad14e1dc2a1dd9f290b9b770232d5335726015f325dbfaecc",
-  "version": "0.2.1-rc.1",
-  "localTest": "npm test passed",
-  "testDigest": "c930dac34416e0dc474dfe56d9ed6cf4c1ec8da50c5af55bc365a6c7d4d82736",
-  "runtime": [
-    {
-      "source": "e1fc3eb7905bc0458b50db742b343e86decd191d59ae42f0ff395abab76c8512",
-      "release": {
-        "geometries": 3,
-        "materials": 3,
-        "textures": 0
-      },
-      "replay": 20,
-      "shader": true,
-      "seed": 5,
-      "program": "657465d53a6a455ef19a10b3ed03395c4df870fa1277a32105afe5c07d53b293"
-    },
-    {
-      "source": "9f68ed7633ceeb566bee76dadd95969cab037700d4a09229bfa17b363115db6f",
-      "release": {
-        "geometries": 3,
-        "materials": 3,
-        "textures": 0
-      },
-      "replay": 364,
-      "shader": true,
-      "seed": 91,
-      "program": "ce0312600d9cfbe2a594f5b02b4b9be9d300136639a49a67776236f040923a66"
-    }
-  ],
+  "order": "BRS-VIS-001 / BRS-ARCH-002",
+  "version": "0.3.0-rc.1",
+  "package": "bad53afee80f70354a3ec9f4a2d1c02d1afba45a1c7e4d4df7527ac8ec7a299d",
+  "source": "ba9613c2d8fe8e7bbeee103cfa7bba2dd923d3e10f8923843caaad9f562fb2ba",
+  "testDigest": "f22abbc393de760d9b8dca4f78e9099f3ba6dd73ad1e2d93f2f0332891a15817",
+  "application": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+  "host": "61c3ca454c289786083b8057827b663a7063111819740b97e461090901d82832",
   "browser": "159.0.8154.113",
-  "scope": "Shader compilation only, two parameter sets. No ray output equivalence claimed."
+  "samples": 251,
+  "focusRange": [
+    0.10881369826394025,
+    0.38267941999813654
+  ],
+  "exposureRange": [
+    1.4931831550900665,
+    2.093869057077581
+  ],
+  "limitations": "Optics shader compiled and ran in one adaptive consumer. Existing shaft bounds tested separately. Physiological calibration and visual approval remain open."
 }
